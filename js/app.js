@@ -41,7 +41,7 @@ const COURSES_DATA = [
     syllabus: [
       {
         session: 'Sesión 1',
-        unit: 'Class 1 of 9 · Greetings & Introductions',
+        unit: 'Class 1 of 8 · Greetings & Introductions',
         date: 'Viernes 20 Nov',
         time: '7:00 - 8:00 p. m.',
         title: 'Hello! (Greetings & Introductions)',
@@ -49,7 +49,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-01.pdf',
         desc: 'Today you say hello, say your name and ask how people are. The H sound phonetics and greetings.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 1 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 1 OF 8",
           title: "Hello! (Greetings & Introductions)",
           subtitle: "Today you say hello, say your name and ask how people are.",
           goals: [
@@ -103,7 +103,7 @@ const COURSES_DATA = [
       },
       {
         session: 'Sesión 2',
-        unit: 'Class 2 of 9 · The Alphabet & Numbers 0–20',
+        unit: 'Class 2 of 8 · The Alphabet & Numbers 0–20',
         date: 'Miércoles 25 Nov',
         time: '7:00 - 8:00 p. m.',
         title: 'ABC and Numbers (Alphabet & 0–20)',
@@ -111,7 +111,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-02.pdf',
         desc: 'Today you spell your name and say phone numbers. Vowel names and TH pronunciation.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 2 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 2 OF 8",
           title: "ABC and Numbers (The Alphabet & Numbers 0–20)",
           subtitle: "Today you spell your name and say phone numbers.",
           goals: [
@@ -164,7 +164,7 @@ const COURSES_DATA = [
       },
       {
         session: 'Sesión 3',
-        unit: 'Class 3 of 9 · Countries & Nationalities',
+        unit: 'Class 3 of 8 · Countries & Nationalities',
         date: 'Viernes 27 Nov',
         time: '7:00 - 8:00 p. m.',
         title: 'Where are you from? (Countries & Nationalities)',
@@ -172,7 +172,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-03.pdf',
         desc: 'Today you say where you are from and your nationality. B and V sounds distinction.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 3 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 3 OF 8",
           title: "Where are you from? (Countries & Nationalities)",
           subtitle: "Today you say where you are from and your nationality.",
           goals: [
@@ -225,7 +225,7 @@ const COURSES_DATA = [
       },
       {
         session: 'Sesión 4',
-        unit: 'Class 4 of 9 · Family Members',
+        unit: 'Class 4 of 8 · Family Members',
         date: 'Miércoles 02 Dic',
         time: '7:00 - 8:00 p. m.',
         title: 'My Family (Close & Extended Family)',
@@ -233,7 +233,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-04.pdf',
         desc: 'Today you talk about your family: who they are and how many. The voiced TH sound.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 4 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 4 OF 8",
           title: "My Family (Family Members)",
           subtitle: "Today you talk about your family: who they are and how many.",
           goals: [
@@ -287,7 +287,7 @@ const COURSES_DATA = [
       },
       {
         session: 'Sesión 5',
-        unit: 'Class 5 of 9 · Colors & Everyday Things',
+        unit: 'Class 5 of 8 · Colors & Everyday Things',
         date: 'Viernes 04 Dic',
         time: '7:00 - 8:00 p. m.',
         title: 'Colors and Things (Objects & Colors)',
@@ -295,7 +295,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-05.pdf',
         desc: 'Today you name colors and objects around you. Articles a/an and S + consonant phonetics.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 5 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 5 OF 8",
           title: "Colors and Things (Colors & Everyday Things)",
           subtitle: "Today you name colors and objects around you.",
           goals: [
@@ -348,69 +348,16 @@ const COURSES_DATA = [
         }
       },
       {
-        session: 'Sesión 6',
-        unit: 'Class 6 of 9 · Days, Months & Time',
+        session: 'Feriado',
+        isHoliday: true,
         date: 'Miércoles 09 Dic',
-        time: '7:00 - 8:00 p. m.',
-        title: 'Days, Months and Time (Calendar & Clocks)',
-        pdfUrl: 'materials/ingles-cero-clase-06.pdf',
-        pdfName: 'PolyglotMap-Ingles-Cero-Clase-06.pdf',
-        desc: 'Today you say the day, the month and the time. Prepositions on/in/at and silent letters.',
-        materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 6 OF 9",
-          title: "Days, Months and Time",
-          subtitle: "Today you say the day, the month and the time.",
-          goals: [
-            "Say days and months: Monday, July, December…",
-            "Tell the time: It's three o'clock. / It's half past seven.",
-            "Say your birthday: My birthday is in May."
-          ],
-          goldenRule: "Golden rule: days and months start with a CAPITAL letter!",
-          vocabulary: [
-            "Monday (MAN-dei)", "Tuesday (TIUS-dei)", "Wednesday (UENZ-dei)", "Thursday (ZERS-dei)", "Friday (FRAI-dei)", "Weekend (UI-kend)",
-            "January (YAN-iu-e-ri)", "July (yu-LAI)", "December (di-SEM-ber)", "What time is it?", "o'clock (o-KLOK)", "half past (jaf past)"
-          ],
-          keyLanguage: [
-            "What day is it? — It's Monday.",
-            "What time is it? — It's three o'clock. / It's half past seven (7:30).",
-            "My birthday is in May.",
-            "Remember: on + day (on Monday) | in + month (in May) | at + time (at five o'clock)"
-          ],
-          pronunciation: "Tricky days: Wednesday (silent D: UENZ-dei, not Wed-nes-day!), Thursday (TH + ER: ZERS-dei), Tuesday (TIUS-dei), Friday (FRAI-dei).",
-          tongueTwisters: [
-            "Chant (the week): Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday: hooray!"
-          ],
-          dialogue: {
-            title: "What time is it? (Read in turns, then swap roles!)",
-            lines: [
-              { speaker: "Dan", text: "Hi! What day is it today?" },
-              { speaker: "Zoe", text: "It's Friday!" },
-              { speaker: "Dan", text: "What time is it?" },
-              { speaker: "Zoe", text: "It's half past six." },
-              { speaker: "Dan", text: "When is your birthday?" },
-              { speaker: "Zoe", text: "It's in July. And yours?" },
-              { speaker: "Dan", text: "In December. See you on Monday!" }
-            ]
-          },
-          readingPassage: {
-            title: "A busy week (Read aloud)",
-            content: "On Monday I study English. / On Thursday I work. / On Friday I meet friends / at half past seven. / I love the weekend! / On Sunday I rest. / My birthday is in July!"
-          },
-          breakoutActivity: {
-            title: "Live Speaking: Mic Round & Schedule Check",
-            tasks: [
-              "1. Say today's day and month: 'Today is ___.'",
-              "2. Tell the time on your clock: 'It's ___ o'clock.'",
-              "3. Ask a classmate: When is your birthday?",
-              "4. Say your favorite day of the week and why."
-            ]
-          },
-          homework: "Exit ticket: Send a voice note: 'My birthday is in ___.'"
-        }
+        time: 'Sin clase en vivo',
+        title: 'Feriado Nacional (9 de Diciembre)',
+        desc: 'Día feriado en Perú (Batalla de Ayacucho). No habrá sesión en vivo; las clases continúan el Viernes 11 Dic con la Sesión 6.'
       },
       {
-        session: 'Sesión 7',
-        unit: 'Class 7 of 9 · Daily Routine',
+        session: 'Sesión 6',
+        unit: 'Class 6 of 8 · Daily Routine',
         date: 'Viernes 11 Dic',
         time: '7:00 - 8:00 p. m.',
         title: 'My Day (Daily Actions & Times)',
@@ -418,7 +365,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-07.pdf',
         desc: 'Today you talk about what you do every day. Third person -S rule and daily verbs.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 7 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 6 OF 8",
           title: "My Day (Daily Routine)",
           subtitle: "Today you talk about what you do every day.",
           goals: [
@@ -469,8 +416,8 @@ const COURSES_DATA = [
         }
       },
       {
-        session: 'Sesión 8',
-        unit: 'Class 8 of 9 · Food & Drinks',
+        session: 'Sesión 7',
+        unit: 'Class 7 of 8 · Food & Drinks',
         date: 'Miércoles 16 Dic',
         time: '7:00 - 8:00 p. m.',
         title: 'Food and Drinks (Likes & Ordering Polite)',
@@ -478,7 +425,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-08.pdf',
         desc: 'Today you say what you like and order food. EE vs I phonetics and café dialogues.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 8 OF 9",
+          tag: "ENGLISH FROM SCRATCH · CLASS 7 OF 8",
           title: "Food and Drinks",
           subtitle: "Today you say what you like and order food.",
           goals: [
@@ -530,8 +477,8 @@ const COURSES_DATA = [
         }
       },
       {
-        session: 'Sesión 9',
-        unit: 'Class 9 of 9 · Review & Final Presentation',
+        session: 'Sesión 8',
+        unit: 'Class 8 of 8 · Review & Final Presentation',
         date: 'Viernes 18 Dic',
         time: '7:00 - 8:00 p. m.',
         title: 'All About Me (Review & Final Presentation)',
@@ -539,7 +486,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Ingles-Cero-Clase-10.pdf',
         desc: 'Today you put everything together and present yourself: name, country, age, likes, favorites and pronunciation lab.',
         materials: {
-          tag: "ENGLISH FROM SCRATCH · CLASS 9 OF 9 · REVIEW & FINAL PRESENTATION",
+          tag: "ENGLISH FROM SCRATCH · CLASS 8 OF 8 · REVIEW & FINAL PRESENTATION",
           title: "All About Me (Review & Final Presentation)",
           subtitle: "Today you put everything together and present yourself.",
           goals: [
@@ -1028,7 +975,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula01.pdf',
         recordingUrl: 'https://www.facebook.com/share/v/1A3ah73M8t/',
         materials: {
-          tag: 'AULA 1 DE 10 · PORTUGUÊS DO ZERO',
+          tag: 'AULA 1 DE 9 · PORTUGUÊS DO ZERO',
           title: 'Aula 1: Alfabeto, Fonética e Saudações',
           subtitle: 'Hoje você conhece os sons do português e cumprimenta em português.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
@@ -1044,7 +991,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula02.pdf',
         recordingUrl: 'https://www.facebook.com/share/v/1JDH9JUD6C/',
         materials: {
-          tag: 'AULA 2 DE 10 · PORTUGUÊS DO ZERO',
+          tag: 'AULA 2 DE 9 · PORTUGUÊS DO ZERO',
           title: 'Aula 2: Apresentações: Ser, Estar, Nacionalidades e Profissões',
           subtitle: 'Hoje você diz quem é, de onde é e o que faz.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
@@ -1060,7 +1007,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula03.pdf',
         recordingUrl: 'https://www.facebook.com/share/v/1CPc7aq1cQ/',
         materials: {
-          tag: 'AULA 3 DE 10 · PORTUGUÊS DO ZERO',
+          tag: 'AULA 3 DE 9 · PORTUGUÊS DO ZERO',
           title: 'Aula 3: Informações Pessoais e Família: Ter, Possessivos e Descrições',
           subtitle: 'Hoje você fala da sua família: quem são e quantos são.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
@@ -1076,7 +1023,7 @@ const COURSES_DATA = [
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula04.pdf',
         recordingUrl: 'https://www.facebook.com/share/v/1Eyud6VUi3/',
         materials: {
-          tag: 'AULA 4 DE 10 · PORTUGUÊS DO ZERO',
+          tag: 'AULA 4 DE 9 · PORTUGUÊS DO ZERO',
           title: 'Aula 4: Rotinas e Atividades: Presente do Indicativo e Frequência',
           subtitle: 'Hoje você fala do que faz todos os dias.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
@@ -1091,7 +1038,7 @@ const COURSES_DATA = [
         pdfUrl: 'materials/portugues-cero-aula-05.pdf',
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula05.pdf',
         materials: {
-          tag: 'AULA 5 DE 10 · PORTUGUÊS DO ZERO',
+          tag: 'AULA 5 DE 9 · PORTUGUÊS DO ZERO',
           title: 'Aula 5: Números, Datas e Horários',
           subtitle: 'Hoje você conta, diz as datas e as horas.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
@@ -1106,68 +1053,61 @@ const COURSES_DATA = [
         pdfUrl: 'materials/portugues-cero-aula-06.pdf',
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula06.pdf',
         materials: {
-          tag: 'AULA 6 DE 10 · PORTUGUÊS DO ZERO',
+          tag: 'AULA 6 DE 9 · PORTUGUÊS DO ZERO',
           title: 'Aula 6: Alimentação e Preferências: Artigos, Gênero, Gostar e Preferir',
           subtitle: 'Hoje você diz o que gosta e pede comida.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
         }
       },
       {
-        session: 'Sesión 7',
+        session: 'Feriado',
+        isHoliday: true,
         date: 'Martes 08 Dic',
-        time: '7:00 - 8:00 p. m.',
-        title: 'Aula 7: Minha Cidade: Lugares, Transportes, Preposições e Direções',
-        desc: 'Hoje você nomeia lugares e dá direções simples.',
-        pdfUrl: 'materials/portugues-cero-aula-07.pdf',
-        pdfName: 'PolyglotMap-Portugues-do-Zero-Aula07.pdf',
-        materials: {
-          tag: 'AULA 7 DE 10 · PORTUGUÊS DO ZERO',
-          title: 'Aula 7: Minha Cidade: Lugares, Transportes, Preposições e Direções',
-          subtitle: 'Hoje você nomeia lugares e dá direções simples.',
-          goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
-        }
+        time: 'Sin clase en vivo',
+        title: 'Feriado Nacional (8 de Diciembre)',
+        desc: 'Día feriado en Perú (Inmaculada Concepción). No habrá sesión en vivo; las clases continúan el Jueves 10 Dic con la Sesión 7.'
       },
       {
-        session: 'Sesión 8',
+        session: 'Sesión 7',
         date: 'Jueves 10 Dic',
         time: '7:00 - 8:00 p. m.',
-        title: 'Aula 8: Compras: Roupas, Cores, Preços e Expressões',
+        title: 'Aula 7: Compras: Roupas, Cores, Preços e Expressões',
         desc: 'Hoje você fala de roupas, cores e preços.',
         pdfUrl: 'materials/portugues-cero-aula-08.pdf',
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula08.pdf',
         materials: {
-          tag: 'AULA 8 DE 10 · PORTUGUÊS DO ZERO',
-          title: 'Aula 8: Compras: Roupas, Cores, Preços e Expressões',
+          tag: 'AULA 7 DE 9 · PORTUGUÊS DO ZERO',
+          title: 'Aula 7: Compras: Roupas, Cores, Preços e Expressões',
           subtitle: 'Hoje você fala de roupas, cores e preços.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
         }
       },
       {
-        session: 'Sesión 9',
+        session: 'Sesión 8',
         date: 'Martes 15 Dic',
         time: '7:00 - 8:00 p. m.',
-        title: 'Aula 9: Tempo Livre: Passatempos, Esportes, Gostos e Ir + Infinitivo',
+        title: 'Aula 8: Tempo Livre: Passatempos, Esportes, Gostos e Ir + Infinitivo',
         desc: 'Hoje você fala dos seus passatempos e dos seus planos.',
         pdfUrl: 'materials/portugues-cero-aula-09.pdf',
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula09.pdf',
         materials: {
-          tag: 'AULA 9 DE 10 · PORTUGUÊS DO ZERO',
-          title: 'Aula 9: Tempo Livre: Passatempos, Esportes, Gostos e Ir + Infinitivo',
+          tag: 'AULA 8 DE 9 · PORTUGUÊS DO ZERO',
+          title: 'Aula 8: Tempo Livre: Passatempos, Esportes, Gostos e Ir + Infinitivo',
           subtitle: 'Hoje você fala dos seus passatempos e dos seus planos.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
         }
       },
       {
-        session: 'Sesión 10',
+        session: 'Sesión 9',
         date: 'Jueves 17 Dic',
         time: '7:00 - 8:00 p. m.',
-        title: 'Aula 10: Descrição de Pessoas, Objetos e Lugares',
+        title: 'Aula 9: Descrição de Pessoas, Objetos e Lugares',
         desc: 'Hoje você descreve pessoas, coisas e lugares.',
         pdfUrl: 'materials/portugues-cero-aula-10.pdf',
         pdfName: 'PolyglotMap-Portugues-do-Zero-Aula10.pdf',
         materials: {
-          tag: 'AULA 10 DE 10 · PORTUGUÊS DO ZERO',
-          title: 'Aula 10: Descrição de Pessoas, Objetos e Lugares',
+          tag: 'AULA 9 DE 9 · PORTUGUÊS DO ZERO',
+          title: 'Aula 9: Descrição de Pessoas, Objetos e Lugares',
           subtitle: 'Hoje você descreve pessoas, cosas e lugares.',
           goldenRule: 'Regla de oro: ¡Práctica constante y conversación activa en cada sesión!'
         }
@@ -1217,7 +1157,7 @@ const COURSES_DATA = [
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula01.pdf",
             "recordingUrl": "https://youtu.be/8tyRhIeMhIA",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 1 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 1 DE 9",
                   "title": "Aula 1: No mercado - Comprar e perguntar preços",
                   "subtitle": "No mercado: Comprar e perguntar preços. Semana 5 · S1 · 2 horas de aula (Roteiro 120 min).",
                   "goals": [
@@ -1313,7 +1253,7 @@ const COURSES_DATA = [
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula02.pdf",
             "recordingUrl": "https://youtu.be/fzMKjemezIw",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 2 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 2 DE 9",
                   "title": "Minhas Experiências Passadas: Ontem, Fim de Semana e Férias",
                   "subtitle": "O que eu fiz: Hoje você conta o que fez ontem e nas férias.",
                   "goals": [
@@ -1404,7 +1344,7 @@ const COURSES_DATA = [
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula03.pdf",
             "recordingUrl": "https://www.youtube.com/watch?v=rL0jCXj7BcM",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 3 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 3 DE 9",
                   "title": "Minha Infância e Lembranças: Hábitos e Experiências do Passado",
                   "subtitle": "Minha infância: Hoje você conta como era sua infância.",
                   "goals": [
@@ -1495,7 +1435,7 @@ const COURSES_DATA = [
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula04.pdf",
             "recordingUrl": "https://www.youtube.com/watch?v=iem_lU53YMg",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 4 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 4 DE 9",
                   "title": "Meus Planos e Projetos: Desejos e Intenções para o Futuro",
                   "subtitle": "Meus planos: Hoje você fala dos seus planos e dos seus sonhos.",
                   "goals": [
@@ -1585,7 +1525,7 @@ const COURSES_DATA = [
             "pdfUrl": "materials/portugues-basico2-aula-05.pdf",
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula05.pdf",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 5 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 5 DE 9",
                   "title": "Viagens e Turismo: Transportes, Hotéis, Reservas e Lugares",
                   "subtitle": "Viagens e turismo: Hoje você viaja, se hospeda e pede informações turísticas.",
                   "goals": [
@@ -1679,7 +1619,7 @@ const COURSES_DATA = [
             "pdfUrl": "materials/portugues-basico2-aula-06.pdf",
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula06.pdf",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 6 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 6 DE 9",
                   "title": "No Restaurante: Pedir Comida, Consultar Preços e Expressar Preferências",
                   "subtitle": "No restaurante: Hoje você pede refeições, bebidas e fecha a conta com elegância.",
                   "goals": [
@@ -1773,109 +1713,23 @@ const COURSES_DATA = [
             }
       },
       {
-            "session": "Sesión 7",
+            "session": "Feriado",
+            "isHoliday": true,
             "date": "Martes 08 Dic",
-            "time": "7:00 - 8:30 p. m.",
-            "title": "Aula 7: Saúde e Bem-Estar: Partes do Corpo, Sintomas e Recomendações",
-            "desc": "Saúde e bem-estar: Hoje você fala de sintomas, dores e vai ao médico ou à farmácia.",
-            "pdfUrl": "materials/portugues-basico2-aula-07.pdf",
-            "pdfName": "PolyglotMap-Portugues-Basico2-Aula07.pdf",
-            "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 7 DE 10",
-                  "title": "Saúde e Bem-Estar: Partes do Corpo, Sintomas e Recomendações",
-                  "subtitle": "Saúde e bem-estar: Hoje você fala de sintomas, dores e vai ao médico ou à farmácia.",
-                  "goals": [
-                        "Identificar as principais partes do corpo humano e expressar dores: Estou com dor de...",
-                        "Descrever sintomas comuns: febre, tosse, gripe, alergia, enjoo.",
-                        "Pedir remédios na farmácia e compreender instruções médicas e conselhos."
-                  ],
-                  "goldenRule": "Regra de ouro: Em português dizemos 'Estou com dor de...' (dor de cabeça, dor de garganta, dor nas costas)!",
-                  "vocabulary": [
-                        "Cabeça (ka-BE-sa) — cabeza",
-                        "Garganta (gar-GAN-ta) — garganta",
-                        "Estômago (es-TO-ma-gu) — estómago",
-                        "Costas (KOS-tas) — espalda",
-                        "Olho / Ouvido (O-lhyu / o-VEE-du) — ojo / oído",
-                        "Dente (DEN-tchi) — diente",
-                        "Febre (FE-bri) — fiebre",
-                        "Gripe / Resfriado (GREE-pee / res-free-A-du) — gripe / resfriado",
-                        "Tosse (TO-see) — tos",
-                        "Remédio / Medicamento (re-ME-djee-u / me-djee-ka-MEN-tu) — medicina",
-                        "Farmácia (far-MA-see-a) — farmacia",
-                        "Receita médica (re-SAY-ta ME-djee-ka) — receta médica"
-                  ],
-                  "keyLanguage": [
-                        "Estou com muita dor de cabeça e acho que estou com febre.",
-                        "Minha garganta está inflamada, tenho tosse seca há dois dias.",
-                        "Você deve tomar este remédio de oito em oito horas após as refeições.",
-                        "Com licença, você tem algum analgésico sem receita médica?",
-                        "Lembre: Expressões de dor: 'Estar com dor de...' ou 'O meu braço / dente está doendo'.",
-                        "Para dar recomendações de saúde: 'Você precisa descansar', 'Você deve beber bastante água'."
-                  ],
-                  "pronunciation": "O som de 'olho' e 'joelho' com LH (/ʎ/): a língua toca o palato duro. As terminações em -te (dente, dor de dente) soam como /tʃi/ em quase todo o Brasil. O som de 'remédio' com som aberto /ɛ/ no é.",
-                  "tongueTwisters": [
-                        "Trava-língua: Tecelão tece tecido para o traje de trinta e três turcos!",
-                        "Dores e remédios: Dor de dente, dor de dente, toma chá bem quente pra ficar contente!"
-                  ],
-                  "dialogue": {
-                        "title": "Na consulta médica (Leia em duplas)",
-                        "lines": [
-                              {
-                                    "speaker": "Médica",
-                                    "text": "Olá, boa tarde! O que você está sentindo hoje?"
-                              },
-                              {
-                                    "speaker": "Leo",
-                                    "text": "Boa tarde, doutora. Desde ontem estou com uma forte dor de garganta e febre alta."
-                              },
-                              {
-                                    "speaker": "Médica",
-                                    "text": "Entendi. Você também está com tosse ou dor no corpo?"
-                              },
-                              {
-                                    "speaker": "Leo",
-                                    "text": "Sim, sinto o corpo todo dolorido e não consigo engolir direito."
-                              },
-                              {
-                                    "speaker": "Médica",
-                                    "text": "Deixe-me examinar sua garganta... Sim, ela está bastante inflamada. Vou prescrever um anti-inflamatório e um antibiótico."
-                              },
-                              {
-                                    "speaker": "Leo",
-                                    "text": "Como devo tomar esses remédios?"
-                              },
-                              {
-                                    "speaker": "Médica",
-                                    "text": "O anti-inflamatório uma vez ao dia e o antibiótico de 12 em 12 horas por sete dias. Beba bastante líquido e repouse!"
-                              }
-                        ]
-                  },
-                  "readingPassage": {
-                        "title": "Cuidados com a saúde e vida ativa (Leitura em voz alta)",
-                        "content": "Manter uma rotina de bem-estar físico e mental é essencial para prevenir doenças e viver com energia. Os médicos brasileiros recomendam praticar ao menos 30 minutos de exercícios aeróbicos por dia, como caminhada, natação ou ciclismo. Além dos exercícios, a hidratação constante é vital, especialmente em climas tropicais onde se perde muito líquido pelo suor. Se você sentir sintomas persistentes como fadiga extrema, tonturas frequentes ou dores crônicas no corpo, nunca tome medicamentos por conta própria; procure sempre uma Unidade Básica de Saúde ou um médico de confiança."
-                  },
-                  "breakoutActivity": {
-                        "title": "Rodada do Microfone: Consulta Médica Express",
-                        "tasks": [
-                              "1. Diga o que você está sentindo usando: 'Estou com dor de... e sinto...'",
-                              "2. Descreva um sintoma comum: 'Acho que peguei um resfriado porque estou com...'",
-                              "3. Dê uma recomendação de saúde ao seu colega: 'Você deve tomar... e descansar.'",
-                              "4. Peça um produto na farmácia: 'Olá, você tem algo para dor de...?'"
-                        ]
-                  },
-                  "homework": "Ticket de saída: Envie um áudio explicando dois sintomas que você teve recentemente e que remédio tomou."
-            }
+            "time": "Sin clase en vivo",
+            "title": "Feriado Nacional (8 de Diciembre)",
+            "desc": "Día feriado en Perú (Inmaculada Concepción). No habrá sesión en vivo; las clases continúan el Jueves 10 Dic con la Sesión 7."
       },
       {
-            "session": "Sesión 8",
+            "session": "Sesión 7",
             "date": "Jueves 10 Dic",
             "time": "7:00 - 8:30 p. m.",
-            "title": "Aula 8: Trabalho e Profissões: Ocupações, Atividades e Experiências",
+            "title": "Aula 7: Trabalho e Profissões: Ocupações, Atividades e Experiências",
             "desc": "Trabalho e profissões: Hoje você descreve sua carreira, suas tarefas e seu currículo.",
             "pdfUrl": "materials/portugues-basico2-aula-08.pdf",
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula08.pdf",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 8 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 7 DE 9",
                   "title": "Trabalho e Profissões: Ocupações, Atividades e Experiências",
                   "subtitle": "Trabalho e profissões: Hoje você descreve sua carreira, suas tarefas e seu currículo.",
                   "goals": [
@@ -1957,15 +1811,15 @@ const COURSES_DATA = [
             }
       },
       {
-            "session": "Sesión 9",
+            "session": "Sesión 8",
             "date": "Martes 15 Dic",
             "time": "7:00 - 8:30 p. m.",
-            "title": "Aula 9: Opiniões e Preferências: Gostos, Opiniões e Comparações",
+            "title": "Aula 8: Opiniões e Preferências: Gostos, Opiniões e Comparações",
             "desc": "Minha opinião: Hoje você expressa o que pensa, compara opções e debate ideias.",
             "pdfUrl": "materials/portugues-basico2-aula-09.pdf",
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula09.pdf",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 9 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 8 DE 9",
                   "title": "Opiniões e Preferências: Gostos, Opiniões e Comparações",
                   "subtitle": "Minha opinião: Hoje você expressa o que pensa, compara opções e debate ideias.",
                   "goals": [
@@ -2047,15 +1901,15 @@ const COURSES_DATA = [
             }
       },
       {
-            "session": "Sesión 10",
+            "session": "Sesión 9",
             "date": "Jueves 17 Dic",
             "time": "7:00 - 8:30 p. m.",
-            "title": "Aula 10: Situações da Vida Diária: Convites, Telefonemas e Pedidos",
+            "title": "Aula 9: Situações da Vida Diária: Convites, Telefonemas e Pedidos",
             "desc": "Convites e telefonemas: Hoje você convida, atende o telefone e pede ajuda com naturalidade.",
             "pdfUrl": "materials/portugues-basico2-aula-10.pdf",
             "pdfName": "PolyglotMap-Portugues-Basico2-Aula10.pdf",
             "materials": {
-                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 10 DE 10",
+                  "tag": "PORTUGUÊS BÁSICO 2 · AULA 9 DE 9",
                   "title": "Situações da Vida Diária: Convites, Telefonemas e Pedidos",
                   "subtitle": "Convites e telefonemas: Hoje você convida, atende o telefone e pede ajuda.",
                   "goals": [
@@ -2477,7 +2331,7 @@ function renderCourses() {
     const flagSvg = getFlagSvg(course.flag);
     const isMeet = course.classLink && course.classLink.includes('meet.google.com');
     const platformName = course.classLink ? (isMeet ? 'Google Meet' : 'Zoom') : 'Virtual';
-    const numClasses = course.syllabus ? course.syllabus.length : 9;
+    const numClasses = course.syllabus ? course.syllabus.filter(s => !s.isHoliday).length : 9;
     const classTerm = course.language === 'Inglés' ? 'Clases' : 'Aulas';
 
     return `
@@ -2781,7 +2635,7 @@ function showBoardingPass(course) {
   const syllabusList = course.syllabus || [];
   const courseAtt = attendanceHistory[course.id] || [];
   const attendanceCount = courseAtt.length;
-  const totalSessions = syllabusList.length || 10;
+  const totalSessions = syllabusList.filter(s => !s.isHoliday).length || 9;
 
   const modalContent = document.getElementById('boardingPassContent');
   if (modalContent) {
@@ -2912,7 +2766,7 @@ function showBoardingPass(course) {
               <div>
                 <h6 class="text-base sm:text-lg font-black text-[#0e34a0] flex items-center gap-2">
                   <span>📖</span>
-                  <span>Temario Oficial & Plan de Vuelo (${syllabusList.length} Sesiones)</span>
+                  <span>Temario Oficial & Plan de Vuelo (${totalSessions} Sesiones)</span>
                 </h6>
                 <p class="text-xs text-slate-500">Cronograma sesión por sesión para todas las fechas del bootcamp</p>
               </div>
@@ -2923,6 +2777,30 @@ function showBoardingPass(course) {
 
             <div class="space-y-2.5">
               ${syllabusList.map((item, idx) => {
+                if (item.isHoliday) {
+                  return `
+                    <div class="p-3.5 rounded-xl border-2 bg-amber-50 border-amber-300 transition-all">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
+                        <div class="flex items-center gap-2 flex-wrap">
+                          <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-2 py-0.5 rounded font-mono uppercase">
+                            🗓️ ${item.session}
+                          </span>
+                          <span class="text-xs font-bold text-amber-900 flex items-center gap-1">
+                            📅 ${item.date}
+                          </span>
+                          <span class="text-[11px] font-mono text-amber-800">
+                            🕒 ${item.time}
+                          </span>
+                        </div>
+                        <span class="text-[10px] font-black text-amber-800 uppercase tracking-wider">
+                          Feriado · Sin clase
+                        </span>
+                      </div>
+                      <h6 class="font-bold text-amber-950 text-sm mt-1.5">${item.title}</h6>
+                      <p class="text-xs text-amber-900/90 mt-0.5">${item.desc}</p>
+                    </div>
+                  `;
+                }
                 const isAttended = courseAtt.includes(item.date);
                 return `
                   <div class="p-3.5 rounded-xl border transition-all ${isAttended ? 'bg-emerald-50 border-emerald-300' : 'bg-slate-50 border-slate-200 hover:border-blue-300'}">
