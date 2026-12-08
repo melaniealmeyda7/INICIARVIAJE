@@ -102,7 +102,7 @@
         <div class="relative">
           <select id="courseSwitchSelect" class="bg-white text-[#0e34a0] font-black text-xs rounded-full px-4 py-2 shadow-md focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">
             <option value="bootcamp-ingles-cero">🇺🇸 Inglés desde cero (DEL 20 NOV AL 18 DIC · EN VIVO)</option>
-            <option value="club-ingles-a2">🇺🇸 Club de Inglés Conversacional · Nivel A2 (DEL 9 NOV AL 14 DIC)</option>
+            <option value="club-ingles-a2">🇺🇸 Club de Conversación · Nivel A2 (DEL 9 NOV AL 14 DIC · EN VIVO)</option>
             <option value="bootcamp-portugues-cero">🇧🇷 Portugués · Desde cero (DEL 17 NOV AL 17 DIC)</option>
             <option value="bootcamp-portugues-basico2">🇧🇷 Portugués · Básico 2 (DEL 17 NOV AL 17 DIC)</option>
           </select>
@@ -553,7 +553,7 @@
         { id: 'bootcamp-portugues-cero', label: '🇧🇷 Portugués · Desde cero (DEL 17 NOV AL 17 DIC · EN VIVO)' },
         { id: 'bootcamp-portugues-basico2', label: '🇧🇷 Portugués · Básico 2 (DEL 17 NOV AL 17 DIC · EN VIVO)' },
         { id: 'bootcamp-ingles-cero', label: '🇺🇸 Inglés desde cero (DEL 20 NOV AL 18 DIC · EN VIVO)' },
-        { id: 'club-ingles-a2', label: '🇺🇸 Club de Inglés Conversacional · Nivel A2 (DEL 9 NOV AL 14 DIC · BLOQUEADO)' }
+        { id: 'club-ingles-a2', label: '🇺🇸 Club de Conversación · Nivel A2 (DEL 9 NOV AL 14 DIC · EN VIVO)' }
       ];
 
       const allowed = currentUser ? getEffectiveAllowedCourses(currentUser) : null;
@@ -642,12 +642,15 @@
             liveBadge.className = "inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200";
           }
         } else {
-          liveBtn.onclick = showLockedClassMessage;
-          liveBtn.className = "w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-2.5 px-3 rounded-xl text-xs text-center border border-slate-200 shadow-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer";
-          liveBtn.innerHTML = `<span>🔒</span> Entrar a la Clase`;
+          liveBtn.onclick = () => {
+            const matSection = document.getElementById('materialesSection');
+            if (matSection) matSection.scrollIntoView({ behavior: 'smooth' });
+          };
+          liveBtn.className = "w-full bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-extrabold py-2.5 px-3 rounded-xl text-xs text-center shadow-md transition-all flex items-center justify-center gap-1.5 cursor-pointer";
+          liveBtn.innerHTML = `<span>📖</span> Ver Materiales y Sesiones`;
           if (liveBadge) {
-            liveBadge.innerText = 'Próximamente';
-            liveBadge.className = "inline-flex items-center gap-1 text-[11px] font-bold text-slate-600 bg-slate-50 px-2.5 py-0.5 rounded-full border border-slate-200";
+            liveBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span> Curso Activo`;
+            liveBadge.className = "inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200";
           }
         }
       }
@@ -793,11 +796,15 @@
                 <a href="${currentAulaCourse.classLink}" target="_blank" class="w-full md:w-36 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-black py-2 px-3 rounded-xl text-xs text-center shadow-xs transition-all flex items-center justify-center gap-1 cursor-pointer">
                   <span>🚀</span> Entrar a Clase
                 </a>
-              ` : `
+              ` : (currentAulaCourse.isLocked ? `
                 <button onclick="alert('🔒 Clase en Vivo Bloqueada\\n\\nEl acceso en vivo a este curso está actualmente bloqueado. ¡Próximamente disponible!');" class="w-full md:w-36 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold py-2 px-3 rounded-xl text-xs text-center border border-slate-300 shadow-xs transition-colors flex items-center justify-center gap-1 cursor-pointer">
                   <span>🔒</span> Bloqueado
                 </button>
-              `}
+              ` : (hasMat ? `
+                <button onclick="openMaterialModal('${currentAulaCourse.id}', ${idx})" class="w-full md:w-44 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-black py-2 px-3 rounded-xl text-xs text-center shadow-xs transition-all flex items-center justify-center gap-1 cursor-pointer">
+                  <span>📖</span> Ver Material
+                </button>
+              ` : ''))}
             </div>
 
           </div>
@@ -1039,6 +1046,17 @@
           </div>
         ` : ''}
 
+        ${m.reading ? `
+          <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200 text-left">
+            <h4 class="text-xs font-black uppercase tracking-wider text-sky-900 mb-1.5 flex items-center gap-1.5">
+              <span>📰</span> Lectura / Warm-up: ${m.reading.title}
+            </h4>
+            <p class="text-xs text-slate-800 leading-relaxed bg-white p-3.5 rounded-xl border border-sky-100">
+              ${m.reading.content}
+            </p>
+          </div>
+        ` : ''}
+
         ${m.readingPassage ? `
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left">
             <h4 class="text-xs font-black uppercase tracking-wider text-slate-700 mb-1.5 flex items-center gap-1.5">
@@ -1117,7 +1135,7 @@
             </div>
           `;
         }
-      } else {
+      } else if (!s.materials) {
         if (host) {
           host.innerHTML = `
             <div class="h-72 flex flex-col items-center justify-center text-slate-400 p-6 text-center bg-slate-900 rounded-2xl border border-slate-800">
@@ -1127,6 +1145,8 @@
             </div>
           `;
         }
+      } else if (host) {
+        host.classList.add('hidden');
       }
     }
 

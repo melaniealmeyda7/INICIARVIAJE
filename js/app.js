@@ -543,14 +543,14 @@ const COURSES_DATA = [
   {
     id: 'club-ingles-a2',
     type: 'CLUB',
-    badgeText: 'CLUB DE INGLÉS CONVERSACIONAL',
+    badgeText: 'CLUB DE CONVERSACIÓN · INGLÉS',
     badgeColor: 'bg-sky-100 text-sky-800 border-sky-200',
     dateBadge: 'DEL 9 NOV AL 14 DIC',
-    statusBadge: '🔒 BLOQUEADO TEMPORALMENTE',
-    statusBadgeColor: 'bg-rose-100 text-rose-800 border-rose-300 font-extrabold',
-    isLocked: true,
+    statusBadge: '🟢 ACTIVO · CLUB DE CONVERSACIÓN',
+    statusBadgeColor: 'bg-emerald-100 text-emerald-800 border-emerald-300 font-extrabold',
+    isLocked: false,
     isClosed: false,
-    title: 'Nivel A2',
+    title: 'Club de Conversación · Nivel A2',
     country: 'Internacional',
     flag: 'usa',
     language: 'Inglés',
@@ -2409,15 +2409,17 @@ function renderCourses() {
           ` : `
             <!-- Botones de Acción Inmediata -->
             <div class="flex flex-wrap items-center gap-2.5 flex-1">
-              <!-- Botón Entrar a Clase -->
-              <a href="${course.classLink}" target="_blank" class="flex-1 sm:flex-initial px-5 py-3 rounded-2xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-black text-xs sm:text-sm shadow-md hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2 border border-emerald-300/40 cursor-pointer">
-                <span class="text-base">🚀</span>
-                <span>ENTRAR A CLASE (${platformName.toUpperCase()})</span>
-                <span class="text-emerald-200 font-bold">»</span>
-              </a>
+              ${course.classLink ? `
+                <!-- Botón Entrar a Clase -->
+                <a href="${course.classLink}" target="_blank" class="flex-1 sm:flex-initial px-5 py-3 rounded-2xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-black text-xs sm:text-sm shadow-md hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2 border border-emerald-300/40 cursor-pointer">
+                  <span class="text-base">🚀</span>
+                  <span>ENTRAR A CLASE (${platformName.toUpperCase()})</span>
+                  <span class="text-emerald-200 font-bold">»</span>
+                </a>
+              ` : ''}
 
               <!-- Botón Ver Materiales -->
-              <a href="aula.html?course=${course.id}" target="_blank" class="flex-1 sm:flex-initial px-4 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm shadow-sm hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer">
+              <a href="aula.html?course=${course.id}" target="_blank" class="flex-1 sm:flex-initial px-5 py-3 rounded-2xl ${course.classLink ? 'bg-blue-600 hover:bg-blue-700 font-extrabold shadow-sm' : 'bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 font-black shadow-md border border-blue-300/40'} text-white text-xs sm:text-sm hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer">
                 <span class="text-base">📖</span>
                 <span>Ver Materiales (${numClasses} ${classTerm}) »</span>
               </a>
