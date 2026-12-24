@@ -2677,7 +2677,7 @@ function showBoardingPass(course) {
               <button onclick="handleLockedExam()" class="bg-slate-800 text-slate-300 hover:text-white font-bold py-3 px-4 rounded-xl text-sm border border-slate-700 opacity-90 flex items-center justify-center gap-2 text-center relative group cursor-pointer">
                 <span class="text-base">📝</span>
                 <span>Examen Final</span>
-                <span class="text-[10px] bg-amber-500 text-slate-950 font-bold px-1.5 py-0.5 rounded ml-1 uppercase">Próximamente</span>
+                <span class="text-[10px] bg-amber-500 text-slate-950 font-bold px-1.5 py-0.5 rounded ml-1 uppercase">Compartido en clase</span>
               </button>
 
             </div>
@@ -2819,7 +2819,7 @@ function recordAttendance(courseId) {
 
 // Aviso de Examen Final Bloqueado
 function handleLockedExam() {
-  alert('📝 Examen Final Bloqueado\n\nDebido a la alta cantidad de participantes, la evaluación se realizará únicamente mediante el Examen Final al término del bootcamp para todos los estudiantes inscritos.');
+  alert('📝 Examen Final\n\nSe compartió durante las sesiones para los que asistieron a clases.');
 }
 
 // Funciones de Control de Acceso Oficial
