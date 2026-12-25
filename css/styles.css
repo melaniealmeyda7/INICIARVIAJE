@@ -197,3 +197,121 @@ body {
   }
 }
 
+/* =========================================================
+   ACCESIBILIDAD INCLUSIVA (DISCAPACIDAD AUDITIVA + AUDIODESCRIPCIÓN)
+   ========================================================= */
+.a11y-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  background: #ffd200;
+  color: #020617;
+  font-weight: 900;
+  font-size: 0.875rem;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 2px solid #020617;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: top 0.2s ease;
+}
+
+.a11y-skip-link:focus {
+  top: 16px;
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.a11y-btn-active {
+  background-color: rgba(255, 210, 0, 0.22) !important;
+  border-color: #ffd200 !important;
+  box-shadow: 0 0 0 2px rgba(255, 210, 0, 0.45);
+}
+
+.a11y-cc-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background-color: #ffd200;
+  color: #020617;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  border: 1px solid #020617;
+  line-height: 1.2;
+}
+
+@keyframes a11yVisualPulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 210, 0, 0.85); }
+  70% { box-shadow: 0 0 0 14px rgba(255, 210, 0, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 210, 0, 0); }
+}
+
+.a11y-visual-pulse {
+  animation: a11yVisualPulse 0.9s ease-out 2;
+}
+
+/* Foco visible mejorado para teclado */
+body.a11y-hearing-mode :focus-visible,
+body.a11y-high-contrast :focus-visible,
+body.a11y-highlight-links :focus-visible {
+  outline: 3px solid #ffd200 !important;
+  outline-offset: 3px !important;
+}
+
+/* Modo Alto Contraste WCAG */
+body.a11y-high-contrast {
+  background-color: #000000 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+body.a11y-high-contrast .white-flyer-card,
+body.a11y-high-contrast .ticket-card {
+  border: 2px solid #ffd200 !important;
+}
+
+/* Resaltar Enlaces y Botones */
+body.a11y-highlight-links a:not(.a11y-skip-link),
+body.a11y-highlight-links button {
+  outline: 2px solid #ffd200 !important;
+  outline-offset: 2px !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+/* Lectura Fácil (mayor claridad y espaciado para comprensión lectora) */
+body.a11y-easy-reading {
+  letter-spacing: 0.03em;
+  word-spacing: 0.12em;
+  line-height: 1.75 !important;
+}
+
+body.a11y-easy-reading p,
+body.a11y-easy-reading li {
+  line-height: 1.8 !important;
+}
+
+/* Reducir Animaciones */
+body.a11y-reduce-motion *,
+body.a11y-reduce-motion *::before,
+body.a11y-reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Indicador visual en modo audiodescripción interactiva */
+body.a11y-interactive-ad button:hover,
+body.a11y-interactive-ad a:hover,
+body.a11y-interactive-ad .white-flyer-card:hover,
+body.a11y-interactive-ad .ticket-card:hover {
+  outline: 3px dashed #ffd200 !important;
+  outline-offset: 2px !important;
+}
+
+
